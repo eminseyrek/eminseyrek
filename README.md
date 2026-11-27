@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:172554,100:0284C7&height=210&section=header&text=Emin%20Seyrek&fontSize=54&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20Software%20Developer&descAlignY=60&descSize=18&fontColor=F8FAFC&animation=fadeIn" alt="Emin Seyrek Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:172554,100:0284C7&height=200&section=header&text=Emin%20Seyrek&fontSize=54&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Mobile%20Developer&descAlignY=60&descSize=18&fontColor=F8FAFC" alt="Emin Seyrek" />
 
   <a href="https://github.com/eminseyrek">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+%26+Mobile+Software+Developer;Web+%E2%80%A2+Frontend+%E2%80%A2+Backend+%E2%80%A2+Mobil+Uygulamalar;Design-Driven+Engineering+%26+Modern+UI%2FUX;S%C3%BCrekli+%C3%96%C4%9Frenen+%26+Geli%C5%9Fime+A%C3%A7%C4%B1k+Geli%C5%9Ftirici" alt="Typing SVG" />
@@ -7,11 +7,11 @@
 
   <br />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emin-s-b894a1243/)
-  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eminseyrekk48@gmail.com)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eminseyrek)
-  ![Konum](https://img.shields.io/badge/Kocaeli%2C%20TR-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)
-  ![Profile Views](https://komarev.com/ghpvc/?username=eminseyrek&color=0284C7&style=for-the-badge&label=Z%C4%B0YARET)
+  <a href="https://www.linkedin.com/in/emin-s-b894a1243/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:eminseyrekk48@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/eminseyrek"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Kocaeli_TR-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Kocaeli, TR" />
+  <img src="https://komarev.com/ghpvc/?username=eminseyrek&color=0284C7&style=for-the-badge&label=ZIYARET" alt="Profile Views" />
 </div>
 
 ---
@@ -49,62 +49,23 @@ Sadece çalışan değil; **tasarım kalitesi yüksek, tutarlı ve estetik** ara
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/globe.svg?color=%2338BDF8" width="16" height="16" align="absmiddle" alt="" />&nbsp; <strong>Web &amp; Frontend</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-0F172A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/shadcn%2Fui-0F172A?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-    </td>
+    <td><code>TypeScript</code> &nbsp;<code>JavaScript</code> &nbsp;<code>React</code> &nbsp;<code>Next.js</code> &nbsp;<code>Vite</code> &nbsp;<code>Tailwind CSS</code> &nbsp;<code>shadcn/ui</code></td>
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/server.svg?color=%2338BDF8" width="16" height="16" align="absmiddle" alt="" />&nbsp; <strong>Backend &amp; Veritabanı</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/NestJS-0F172A?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
-      <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Prisma-0F172A?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-      <img src="https://img.shields.io/badge/Drizzle-0F172A?style=flat-square&logo=drizzle&logoColor=C5F74F" alt="Drizzle" />
-      <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-      <img src="https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
-    </td>
+    <td><code>NestJS</code> &nbsp;<code>Node.js</code> &nbsp;<code>Express</code> &nbsp;<code>FastAPI</code> &nbsp;<code>PostgreSQL</code> &nbsp;<code>Prisma</code> &nbsp;<code>Drizzle</code> &nbsp;<code>Supabase</code> &nbsp;<code>Firebase</code></td>
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/smartphone.svg?color=%2338BDF8" width="16" height="16" align="absmiddle" alt="" />&nbsp; <strong>Mobil Geliştirme</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/React_Native-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-      <img src="https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-      <img src="https://img.shields.io/badge/Swift_%26_SwiftUI-0F172A?style=flat-square&logo=swift&logoColor=FA7343" alt="Swift & SwiftUI" />
-      <img src="https://img.shields.io/badge/WebRTC-0F172A?style=flat-square&logo=webrtc&logoColor=38BDF8" alt="WebRTC" />
-      <img src="https://img.shields.io/badge/WidgetKit_%26_Reanimated-0F172A?style=flat-square&logo=apple&logoColor=white" alt="WidgetKit & Reanimated" />
-    </td>
+    <td><code>React Native</code> &nbsp;<code>Expo</code> &nbsp;<code>Swift</code> &nbsp;<code>SwiftUI</code> &nbsp;<code>WebRTC</code> &nbsp;<code>WidgetKit</code> &nbsp;<code>Reanimated</code></td>
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/palette.svg?color=%2338BDF8" width="16" height="16" align="absmiddle" alt="" />&nbsp; <strong>Tasarım &amp; Creative UI</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Figma-0F172A?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
-      <img src="https://img.shields.io/badge/Design_Systems-0F172A?style=flat-square&logo=storybook&logoColor=FF4785" alt="Design Systems" />
-      <img src="https://img.shields.io/badge/Three.js_%26_R3F-0F172A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js & R3F" />
-      <img src="https://img.shields.io/badge/GSAP_%26_Lenis-0F172A?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP & Lenis" />
-      <img src="https://img.shields.io/badge/Framer_Motion-0F172A?style=flat-square&logo=framer&logoColor=0055FF" alt="Framer Motion" />
-      <img src="https://img.shields.io/badge/Lottie-0F172A?style=flat-square&logo=lottiefiles&logoColor=00DDB3" alt="Lottie" />
-    </td>
+    <td><code>Figma</code> &nbsp;<code>Design Systems</code> &nbsp;<code>Three.js</code> &nbsp;<code>React Three Fiber</code> &nbsp;<code>GSAP</code> &nbsp;<code>Lenis</code> &nbsp;<code>Framer Motion</code> &nbsp;<code>Lottie</code></td>
   </tr>
   <tr>
     <td><img src="https://api.iconify.design/lucide/cpu.svg?color=%2338BDF8" width="16" height="16" align="absmiddle" alt="" />&nbsp; <strong>AI, DevOps &amp; Araçlar</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-      <img src="https://img.shields.io/badge/TensorFlow_%26_Keras-0F172A?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow & Keras" />
-      <img src="https://img.shields.io/badge/Streamlit-0F172A?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-      <img src="https://img.shields.io/badge/Nginx-0F172A?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" />
-      <img src="https://img.shields.io/badge/Cloudflare-0F172A?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-      <img src="https://img.shields.io/badge/Git_%26_GitHub-0F172A?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-    </td>
+    <td><code>Python</code> &nbsp;<code>TensorFlow</code> &nbsp;<code>Keras</code> &nbsp;<code>Streamlit</code> &nbsp;<code>Docker</code> &nbsp;<code>Nginx</code> &nbsp;<code>Cloudflare</code> &nbsp;<code>Git &amp; GitHub</code></td>
   </tr>
 </table>
 
@@ -116,7 +77,7 @@ Sadece çalışan değil; **tasarım kalitesi yüksek, tutarlı ve estetik** ara
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/globe.svg?color=%2338BDF8" width="18" height="18" align="absmiddle" alt="" />&nbsp; Full-Stack Web &amp; Kurumsal Paneller</h3>
-      <img src="https://img.shields.io/badge/Web-Frontend_%26_Backend-0284C7?style=flat-square" alt="Full-Stack Web" />
+      <sub><strong>WEB • FRONTEND &amp; BACKEND</strong></sub>
       <br /><br />
       <p>
         Yönetim panelleri, operasyon ve envanter sistemleri, rol bazlı yetkilendirme (RBAC), gerçek zamanlı veri akışı ve yüksek performanslı <strong>uçtan uca web uygulamaları</strong> geliştiriyorum.
@@ -127,7 +88,7 @@ Sadece çalışan değil; **tasarım kalitesi yüksek, tutarlı ve estetik** ara
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/smartphone.svg?color=%2338BDF8" width="18" height="18" align="absmiddle" alt="" />&nbsp; Mobil Uygulama Geliştirme</h3>
-      <img src="https://img.shields.io/badge/Mobil-iOS_%26_Android-059669?style=flat-square" alt="Mobil Geliştirme" />
+      <sub><strong>MOBİL • iOS &amp; ANDROID</strong></sub>
       <br /><br />
       <p>
         Çevrimdışı çalışabilen (<strong>offline-first</strong>), gerçek zamanlı iletişim (WebRTC / WebSocket), akıllı bildirim, konum ve widget destekli modern <strong>cross-platform ve native mobil uygulamalar</strong> geliştiriyorum.
@@ -140,7 +101,7 @@ Sadece çalışan değil; **tasarım kalitesi yüksek, tutarlı ve estetik** ara
   <tr>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/palette.svg?color=%2338BDF8" width="18" height="18" align="absmiddle" alt="" />&nbsp; Tasarım Odaklı Arayüzler &amp; Creative UI</h3>
-      <img src="https://img.shields.io/badge/Design--Driven-UI_%2F_UX-7C3AED?style=flat-square" alt="Design Driven UI" />
+      <sub><strong>DESIGN-DRIVEN • UI / UX</strong></sub>
       <br /><br />
       <p>
         <strong>Figma</strong> ve design system disiplinini merkeze alarak; tipografi, renk hiyerarşisi, akıcı mikro animasyonlar ve <strong>3D etkileşimli web deneyimleri</strong> sunan modern arayüzler tasarlayıp kodluyorum.
@@ -151,7 +112,7 @@ Sadece çalışan değil; **tasarım kalitesi yüksek, tutarlı ve estetik** ara
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://api.iconify.design/lucide/server.svg?color=%2338BDF8" width="18" height="18" align="absmiddle" alt="" />&nbsp; Backend Mimarisi, AI &amp; DevOps</h3>
-      <img src="https://img.shields.io/badge/Altyap%C4%B1-API_%26_Production-EA580C?style=flat-square" alt="Backend & DevOps" />
+      <sub><strong>ALTYAPI • API &amp; PRODUCTION</strong></sub>
       <br /><br />
       <p>
         Güvenli kimlik doğrulama, temiz veritabanı modelleme, yapay zeka / görüntü işleme servis entegrasyonları ve <strong>Docker &amp; Nginx</strong> tabanlı canlıya hazır (production-ready) altyapılar kuruyorum.
@@ -207,11 +168,11 @@ Yeni projeler, tam zamanlı **Full-Stack / Frontend / Backend / Mobil** rolleri 
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ba%C4%9Flant%C4%B1_Kur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emin-s-b894a1243/)
-[![Email](https://img.shields.io/badge/Email-Mesaj_G%C3%B6nder-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eminseyrekk48@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Takip_Et-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eminseyrek)
+<a href="https://www.linkedin.com/in/emin-s-b894a1243/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:eminseyrekk48@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/eminseyrek"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<br />
+<br /><br />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:172554,100:0284C7&height=95&section=footer" alt="Footer" />
 
