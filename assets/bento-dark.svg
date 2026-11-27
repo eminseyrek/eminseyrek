@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" role="img" aria-labelledby="ttl desc">
+<title id="ttl">Emin Seyrek — profile</title><desc id="desc">Full-stack and mobile developer based in Kocaeli, Türkiye. Stack: Swift, SwiftUI, React Native, TypeScript, NestJS, PostgreSQL. Contact: eminseyrekk48@gmail.com.</desc>
+<clipPath id="hero"><rect x="10" y="10" width="480" height="480" rx="32"/></clipPath><rect x="10" y="10" width="480" height="480" rx="32" fill="#1C1C1E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<g clip-path="url(#hero)" fill="none">
+<circle cx="490" cy="10" r="150" stroke="#F5F5F7" stroke-opacity="0.1" stroke-width="1.5"/>
+<circle cx="490" cy="10" r="210" stroke="#F5F5F7" stroke-opacity="0.07" stroke-width="1.5"/>
+<circle cx="490" cy="10" r="270" stroke="#F5F5F7" stroke-opacity="0.05" stroke-width="1.5"/>
+</g>
+<rect x="44" y="44" width="150" height="36" rx="18" fill="rgba(48,209,88,0.16)"/>
+<circle cx="64" cy="62" r="5" fill="#30D158"/>
+<text x="78" y="68" font-size="15" font-weight="600" fill="#30D158" text-anchor="start" letter-spacing="0">Open to work</text>
+<text x="44" y="160" font-size="28" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.4">Full-stack &amp;</text>
+<text x="44" y="194" font-size="28" font-weight="600" fill="#98989D" text-anchor="start" letter-spacing="-0.4">mobile developer.</text>
+<text x="40" y="320" font-size="104" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-4">Emin</text>
+<text x="40" y="412" font-size="104" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-4">Seyrek</text>
+<text x="44" y="464" font-size="16" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">Kocaeli, Türkiye</text>
+<clipPath id="tools"><rect x="510" y="10" width="480" height="230" rx="32"/></clipPath><rect x="510" y="10" width="480" height="230" rx="32" fill="#1C1C1E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="544" y="56" font-size="12" font-weight="700" fill="#98989D" text-anchor="start" letter-spacing="1.4">TOOLBOX</text>
+<text x="544" y="94" font-size="13" font-weight="600" fill="#98989D" text-anchor="start" letter-spacing="0">Mobile</text>
+<text x="630" y="94" font-size="15.5" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.1">Swift · SwiftUI · React Native · Expo</text>
+<text x="544" y="126" font-size="13" font-weight="600" fill="#98989D" text-anchor="start" letter-spacing="0">Web</text>
+<text x="630" y="126" font-size="15.5" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.1">TypeScript · React · Next.js · Tailwind</text>
+<text x="544" y="158" font-size="13" font-weight="600" fill="#98989D" text-anchor="start" letter-spacing="0">Backend</text>
+<text x="630" y="158" font-size="15.5" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.1">NestJS · FastAPI · PostgreSQL · Prisma</text>
+<text x="544" y="190" font-size="13" font-weight="600" fill="#98989D" text-anchor="start" letter-spacing="0">Design</text>
+<text x="630" y="190" font-size="15.5" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.1">Figma · Three.js · GSAP · Framer Motion</text>
+<text x="544" y="222" font-size="13" font-weight="600" fill="#98989D" text-anchor="start" letter-spacing="0">Ship</text>
+<text x="630" y="222" font-size="15.5" font-weight="600" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.1">Docker · Nginx · Cloudflare · Git</text>
+<clipPath id="edu"><rect x="510" y="260" width="230" height="230" rx="32"/></clipPath><rect x="510" y="260" width="230" height="230" rx="32" fill="#1C1C1E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="538" y="306" font-size="12" font-weight="700" fill="#98989D" text-anchor="start" letter-spacing="1.4">EDUCATION</text>
+<text x="538" y="356" font-size="24" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.5">Information</text>
+<text x="538" y="384" font-size="24" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.5">Systems &amp;</text>
+<text x="538" y="412" font-size="24" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.5">Technologies</text>
+<text x="538" y="454" font-size="13" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">Sivas Cumhuriyet</text>
+<text x="538" y="472" font-size="13" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">University</text>
+<clipPath id="lang"><rect x="760" y="260" width="230" height="230" rx="32"/></clipPath><rect x="760" y="260" width="230" height="230" rx="32" fill="#1C1C1E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="788" y="306" font-size="12" font-weight="700" fill="#98989D" text-anchor="start" letter-spacing="1.4">LANGUAGES</text>
+<circle cx="832" cy="374" r="33" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="9"/>
+<circle cx="832" cy="374" r="33" fill="none" stroke="#30D158" stroke-width="9"/>
+<text x="832" y="379" font-size="14" font-weight="700" fill="#F5F5F7" text-anchor="middle" letter-spacing="0">TR</text>
+<text x="832" y="442" font-size="14" font-weight="600" fill="#F5F5F7" text-anchor="middle" letter-spacing="0">Turkish</text>
+<text x="832" y="462" font-size="13" font-weight="500" fill="#98989D" text-anchor="middle" letter-spacing="0">Native</text>
+<circle cx="918" cy="374" r="33" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="9"/>
+<path d="M918.00,341.00 A33,33 0 0 1 918.00,407.00" fill="none" stroke="#0A84FF" stroke-width="9" stroke-linecap="round"/>
+<text x="918" y="379" font-size="14" font-weight="700" fill="#F5F5F7" text-anchor="middle" letter-spacing="0">EN</text>
+<text x="918" y="442" font-size="14" font-weight="600" fill="#F5F5F7" text-anchor="middle" letter-spacing="0">English</text>
+<text x="918" y="462" font-size="13" font-weight="500" fill="#98989D" text-anchor="middle" letter-spacing="0">B1</text>
+<clipPath id="how"><rect x="10" y="510" width="480" height="230" rx="32"/></clipPath><rect x="10" y="510" width="480" height="230" rx="32" fill="#1C1C1E" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+<text x="44" y="556" font-size="12" font-weight="700" fill="#98989D" text-anchor="start" letter-spacing="1.4">HOW I BUILD</text>
+<rect x="44" y="580" width="190" height="1" fill="rgba(255,255,255,0.10)"/>
+<text x="44" y="610" font-size="17" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.2">Design-to-code</text>
+<text x="44" y="632" font-size="13" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">Figma to pixels, nothing lost.</text>
+<rect x="264" y="580" width="190" height="1" fill="rgba(255,255,255,0.10)"/>
+<text x="264" y="610" font-size="17" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.2">Type-safe</text>
+<text x="264" y="632" font-size="13" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">TypeScript, Jest, Vitest.</text>
+<rect x="44" y="652" width="190" height="1" fill="rgba(255,255,255,0.10)"/>
+<text x="44" y="682" font-size="17" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.2">Secure early</text>
+<text x="44" y="704" font-size="13" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">JWT, Argon2, CSP, RLS.</text>
+<rect x="264" y="652" width="190" height="1" fill="rgba(255,255,255,0.10)"/>
+<text x="264" y="682" font-size="17" font-weight="700" fill="#F5F5F7" text-anchor="start" letter-spacing="-0.2">Ships clean</text>
+<text x="264" y="704" font-size="13" font-weight="500" fill="#98989D" text-anchor="start" letter-spacing="0">Docker, Nginx, Cloudflare.</text>
+<clipPath id="contact"><rect x="510" y="510" width="480" height="230" rx="32"/></clipPath><rect x="510" y="510" width="480" height="230" rx="32" fill="#0A84FF" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+<text x="544" y="598" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-1.2">Let’s build</text>
+<text x="544" y="642" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-1.2">something good.</text>
+<text x="544" y="694" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="start" letter-spacing="0">eminseyrekk48@gmail.com</text>
+<text x="544" y="716" font-size="13" font-weight="500" fill="#FFFFFF" fill-opacity="0.78" text-anchor="start" letter-spacing="0">Remote · hybrid · on-site</text>
+</svg>
