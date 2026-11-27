@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
-  <img src="assets/bento-light.svg" alt="Emin Seyrek — full-stack and mobile developer in Kocaeli, Türkiye. Stack: Swift, SwiftUI, React Native, TypeScript, NestJS, PostgreSQL." width="100%">
+  <img src="assets/bento-light.svg" alt="Emin Seyrek — full-stack, mobile and web developer in Kocaeli, Türkiye. Stack: Swift, SwiftUI, React Native, Expo, TypeScript, React, Next.js, NestJS, Node.js, FastAPI, PostgreSQL, Prisma, Supabase, Firebase, Figma, Three.js, TensorFlow, Docker." width="100%">
 </picture>
 
 <br>
